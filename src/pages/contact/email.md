@@ -1,5 +1,5 @@
 ---
-title: Email
-icon: carbon:email
-url: mailto:juz@hoper.ph
+title: "Email"
+icon: "carbon:email"
+url: "mailto:hi@desi.kiwi"
 ---

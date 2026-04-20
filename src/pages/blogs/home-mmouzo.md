@@ -1,8 +1,14 @@
 ---
-title: The Crew
-date: 11/2022 - Present
-url: http://em.gl/giw
-url_name: em.gl
+title: "The Grounded Wire"
+date: "2026 - Present"
+url: "https://desi.kiwi"
+url_name: "desi.kiwi"
 ---
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+### Blogging in the Age of GPT
+
+This is my personal digital space where I explore the intersection of technology, human experience, and digital sovereignty. 
+
+**Tagline:** "The Grounded Wire"
+
+I focus on documenting my journey with local AI models, Linux-based home lab management, and maintaining a humancentric perspective in an increasingly automated world.

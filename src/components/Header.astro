@@ -2,57 +2,42 @@
 import { Icon } from "astro-icon/components";
 import { Image } from "astro:assets";
 import * as about from "../pages/about/about.md";
-import profileImage from "../assets/profile.webp";
+// UPDATED: Changed from profile.webp to profile-pic.jpg
+import profileImage from "../assets/profile-pic.jpg";
 ---
 
-<header class="mx-auto pt-6 pb-2 relative">
-  <article
-    class="flex flex-col md:flex-col items-center gap-4 w-full max-w-2xl"
-  >
-    <div
-      class="flex-shrink-0 w-20 md:w-24 rounded-full shadow-sm overflow-hidden"
-    >
+<header class="mx-auto pt-6 pb-2">
+  <article class="flex flex-col items-center gap-4 w-full max-w-2xl mx-auto">
+    <div class="flex-shrink-0 w-20 md:w-24 rounded-full shadow-sm overflow-hidden">
       <Image
         alt={`Profile picture of ${about.frontmatter.name}`}
         src={profileImage}
         width={120}
         height={120}
         loading="eager"
-        class="grayscale-[50] hover:grayscale-0"
+        class="grayscale-[50] hover:grayscale-0 object-cover"
       />
     </div>
 
-    <div class="text-center">
-      <div
-        class="flex justify-center md:justify-between items-center mb-2 relative"
-      >
-        <h1 class="text-3xl font-extrabold tracking-tight md:text-3xl relative">
-          {about.frontmatter.name}
-          <div class="absolute top-0 left-full ml-2 -mt-4">
-            <div class="badge w-max text-sm font-light badge-outline shadow-lg">
-              {about.frontmatter.pronouns}
-            </div>
-          </div>
-        </h1>
+    <div class="text-center flex flex-col items-center">
+      <h1 class="text-3xl font-extrabold tracking-tight">
+        {about.frontmatter.name}
+      </h1>
+      
+      <div class="mt-1">
+        <div class="badge text-sm font-light badge-outline shadow-sm px-3 py-3">
+          {about.frontmatter.pronouns || "he/him"}
+        </div>
       </div>
-      <h2 class="text-lg mb-2 text-secondary">
+
+      <h2 class="text-lg mt-3 text-secondary font-medium">
         {about.frontmatter.designation}
       </h2>
-      <div class="flex items-center justify-center mt-1">
+
+      <div class="flex items-center justify-center mt-1 opacity-80">
         <Icon name="carbon:location" class="w-4 h-4 mr-1" />
-        <p class="text-sm text-secondary">{about.frontmatter.location}</p>
+        <p class="text-sm">{about.frontmatter.location}</p>
       </div>
     </div>
   </article>
 </header>
-
-<style>
-  @media (max-width: 768px) {
-    .flex-col.justify-end {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-    }
-  }
-</style>

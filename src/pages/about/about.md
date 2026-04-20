@@ -1,10 +1,11 @@
 ---
-title: about
-name: "Cezar Kelso"
-designation: "Senior Detective"
-location: Los Angeles, CA 90001
-pronouns: "he/him/el"
-website: "http://tafutza.hn/kos"
+name: "Umakant Chaudhari"
+designation: "Support Worker | Management & Engineering Professional"
+location: "Christchurch, Canterbury 8042"
+email: "eumakant@gmail.com"
+phone: "022 500 5015"
 ---
 
-Highly skilled and experienced law enforcement professional with over two decades of service in various specialized units. Adept at conducting complex investigations, coordinating tactical operations, and providing leadership in high-pressure situations. Known for exceptional problem-solving abilities, strategic thinking, and dedication to upholding the law. Seeking opportunities to leverage expertise in a challenging environment where I can continue to make a meaningful impact.
+Highly motivated and safety-oriented Support Worker with over 8 years of experience providing person-centered care in the healthcare and disability sectors. I combine a compassionate, holistic approach to wellness with a strong analytical foundation from my background in Engineering and Management.
+
+Beyond my professional work, I am a digital sovereignty enthusiast who manages a clustered Home Lab and a dedicated gardener focused on sustainable horticulture. I pride myself on being a lifelong learner, whether it’s mastering de-escalation techniques or exploring the latest in Linux and AI.

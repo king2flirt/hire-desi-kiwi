@@ -1,15 +1,9 @@
 ---
-title: Bachelor of Science in Criminal Justice
-location: University of California, Los Angeles (UCLA)
-url: http://foeberoz.gm/kuj
-institute: University of California
-date: 1970-1975
-tags:
-  [
-    "Criminal Justice",
-    "Law Enforcement",
-    "Legal Studies",
-    "Public Safety",
-    "Court System",
-  ]
+title: "NZ Certificate in Health and Wellbeing (Level 3)"
+location: "Christchurch (Online)"
+institute: "NZ Career College"
+url: "https://desi.kiwi"
+date: "2022 - Ongoing"
+tags: ["Healthcare", "Wellbeing"]
 ---
+Focusing on person-centered care and clinical reporting.

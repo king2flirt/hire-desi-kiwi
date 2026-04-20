@@ -1,8 +1,9 @@
 ---
-title: Advanced SWAT Tactics and Leadership Training
-location: FBI Academy
-url: http://ni.sb/mehanad
-institute: FBI Academy
-date: 1975-1980
-tags: ["Conflict Resolution", "Strategic Planning", "Risk Assessment", "Firearms Training", "Emergency Response"]
+title: "Postgraduate Diploma in Agribusiness / Management"
+location: "Hamilton, NZ"
+institute: "University of Waikato"
+url: "https://desi.kiwi"
+date: "2012"
+tags: ["Management", "Agribusiness"]
 ---
+Advanced studies in management and primary sector operations.

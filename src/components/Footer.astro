@@ -1,25 +1,18 @@
 ---
-import { Image } from "astro:assets";
-import flagImage from "../assets/gl_flag_128x.png";
-
-const getYear = () => new Date().getFullYear().toString();
+import { Icon } from "astro-icon/components";
+const year = new Date().getFullYear();
 ---
 
-<footer class="flex justify-center items-center bg-transparent py-4">
-  <p class="flex items-center text-center font-light text-sm text-secondary">
-    &copy; {getYear()} developed by
-    <a
-      target="_blank"
-      class="link ml-1"
-      href="https://github.com/mmouzo"
-      rel="noopener noreferrer">Martín Mouzo Silva</a
-    >
-  </p>
-  <Image
-    class="rounded-full w-4 h-4 ml-2 shadow-md border border-black"
-    src={flagImage}
-    alt="Galician Flag"
-    width={16}
-    height={16}
-  />
+<footer class="footer footer-center p-10 bg-base-200 text-base-content rounded">
+  <nav class="grid grid-flow-col gap-4">
+    </nav>
+  <aside>
+    <div class="flex items-center gap-1 text-sm opacity-70">
+      <p>© {year} Developed by <strong>Umakant Chaudhari</strong></p>
+    </div>
+    <div class="flex items-center gap-2 mt-2">
+      <p class="text-xs italic">The Grounded Wire</p>
+      <Icon name="carbon:flash" class="w-4 h-4 text-secondary" />
+    </div>
+  </aside>
 </footer>

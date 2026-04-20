@@ -21,12 +21,11 @@ type MarkdownInstance = {
 };
 
 const works = Object.values(import.meta.glob("../pages/works/*.md", { eager: true })) as MarkdownInstance[];
-const projects = Object.values(import.meta.glob("../pages/projects/*.md", { eager: true })) as MarkdownInstance[];
+const skills = Object.values(import.meta.glob("../pages/skills/*.md", { eager: true })) as MarkdownInstance[];
 const studies = Object.values(import.meta.glob("../pages/studies/*.md", { eager: true })) as MarkdownInstance[];
 const certificates = Object.values(import.meta.glob("../pages/certificates/*.md", { eager: true })) as MarkdownInstance[];
 const blogs = Object.values(import.meta.glob("../pages/blogs/*.md", { eager: true })) as MarkdownInstance[];
 const contact = Object.values(import.meta.glob("../pages/contact/*.md", { eager: true })) as MarkdownInstance[];
-const PDF = "/cv-20240219.pdf";
 ---
 
 <div class="join join-vertical gap-1">
@@ -71,9 +70,9 @@ const PDF = "/cv-20240219.pdf";
     }
   </AccordionLayout>
 
-  <AccordionLayout title={"Projects"} icon={"carbon:tools"}>
+  <AccordionLayout title={"Skills & Interests"} icon={"carbon:skill-level-advanced"}>
     {
-      projects.map((item) => {
+      skills.map((item) => {
         return (
           <Card
             title={item.frontmatter.title}
@@ -81,7 +80,7 @@ const PDF = "/cv-20240219.pdf";
             description={item.compiledContent()}
             tags={item.frontmatter.tags}
             url={item.frontmatter.url}
-            url_name={"View project"}
+            url_name={"Details"}
           />
         );
       })
@@ -121,23 +120,22 @@ const PDF = "/cv-20240219.pdf";
     }
   </AccordionLayout>
 
-  <AccordionLayout title={"Files"} icon={"carbon:volume-file-storage"}>
-    <div class="flex justify-center w-full">
+  <AccordionLayout title={"Resume"} icon={"carbon:document"}>
+    <div class="flex justify-center w-full py-4">
       <div
         class="card card-compact card-bordered border-[oklch(var(--s))] w-96 md:w-112 lg:w-128 hover:shadow-lg transition-all"
       >
-        <figure>
-          <object data={PDF} type="application/pdf" width="100%"></object>
-        </figure>
-        <div class="card-body">
-          <h2 class="card-title">Resume</h2>
-          <p>View and download my resume by clicking on the button below</p>
-          <div class="card-actions justify-end">
-            <a target="_blank" href={PDF}>
-              <button class="btn btn-outline">
-                <p>Download resume</p>
-                <Icon name="carbon:document-pdf" class="w-6 h-6 ml-1" />
-              </button>
+        <div class="card-body items-center text-center">
+          <h2 class="card-title text-xl">Official Resume</h2>
+          <p>Click below to view or download my latest professional resume via Google Docs.</p>
+          <div class="card-actions mt-4">
+            <a 
+              target="_blank" 
+              href="https://docs.google.com/document/d/1RuDmLhZMFNNcxgOwcBhYSGzAMvcUBrdfKq-9K0sVwmA/edit?usp=sharing"
+              class="btn btn-outline btn-primary px-8"
+            >
+              <span>View Resume</span>
+              <Icon name="carbon:launch" class="w-5 h-5 ml-2" />
             </a>
           </div>
         </div>
